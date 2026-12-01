@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>মাইসেলফ তৌফিক | পার্সোনাল পোর্টফোলিও</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f0f4f8;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #0066cc, #004080);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+        }
+        .info-card {
+            background-color: #eef5fc;
+            border-left: 5px solid #0066cc;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 6px;
+        }
+        .info-card h2 {
+            color: #004080;
+            margin-bottom: 12px;
+        }
+        .info-card p {
+            font-size: 1.15rem;
+            margin: 6px 0;
+        }
+        .about-section h3 {
+            color: #0066cc;
+            margin-bottom: 10px;
+            font-size: 1.4rem;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #222;
+            color: #ccc;
+            margin-top: 50px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>মাইসেলফ তৌফিক</h1>
+        <p>সাবজেক্ট: পলাশ</p>
+    </header>
+
+    <div class="container">
+        <div class="info-card">
+            <h2>ব্যক্তিগত তথ্য</h2>
+            <p><strong>নাম:</strong> এসএম তৌফিক</p>
+            <p><strong>রোল:</strong> 177</p>
+            <p><strong>সাবজেক্ট:</strong> পলাশ</p>
+        </div>
+
+        <div class="about-section">
+            <h3>আমার সম্পর্কে</h3>
+            <p>
+                স্বাগতম! এটি আমার ব্যক্তিগত পোর্টফোলিও ওয়েবপেজ। আমি নতুন কিছু শিখতে এবং প্রযুক্তির মাধ্যমে নিজেকে আরও দক্ষ করে তুলতে ভালোবাসি।
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; ২০২৬ এসএম তৌফিক (রোল: 177) | সর্বস্বত্ব সংরক্ষিত</p>
+    </footer>
+
+</body>
+</html>
